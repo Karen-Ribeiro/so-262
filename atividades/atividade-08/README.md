@@ -8,7 +8,3 @@ Entregas do trabalho/projeto:
 3) Apresentação da equipe.
 
 Obs: Na apresentação, os componentes das equipes serão arguidos de forma a evidenciar a participação e contribuição no desenvolvimento do projeto.   
-Datas:
-1) Planejarei as datas com as entregas a serem feitas.
-2) Hoje. Definam os componentes das equipes e me enviem por este mural.
-3) Reforçando o lembrete. Equipes com o máximo de 4 componentes.
